@@ -69,7 +69,7 @@
   },
   "volcano": {
     "url": "https://www.jma.go.jp/bosai/volcano/const/volcano_list.json",
-    "lastModified": "2026-11-09T05:24:56+00:00"
+    "lastModified": "2026-12-09T05:20:39+00:00"
   },
   "windProfilerStation": {
     "url": "https://www.jma.go.jp/bosai/windprofiler/const/station.json",
